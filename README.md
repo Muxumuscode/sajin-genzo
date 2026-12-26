@@ -119,6 +119,13 @@ versions, a full-screen viewer and your own recipe cards: the plan, what was bui
 
 An Android version is planned for later: see [ANDROID.md](ANDROID.md).
 
+## Works with
+
+- **[FAUXJI for the Samsung TL500](https://github.com/Muxumuscode/fauxji-film-tl500)**: the camera mod whose film rolls this app develops. You don't need it
+  to use the app.
+
+Everything else I'm building is on [projects.maxmetrics.org](https://projects.maxmetrics.org).
+
 ## Where things go
 
 The library (default `Pictures/Sajin Genzo`; a `Pictures/Safelight` library from version 0.1 is kept, change it with **Library folder…**):
