@@ -219,10 +219,6 @@ HDR photos to a film-scan-like effective resolution *before* the grain, add a hi
 keep the processing in float (no real data loss). A setting such as *Authentic scan* (default on in the Photo Lab, a plain choice in
 the Darkroom), with a way to keep every pixel.
 
-**Sleep screens for an e-reader: idea, 26 Dec 2026, not started.** An export that crops prints to 540x960 and turns them into 16 grays,
-for the sleep screen of a LilyGo T5 running [InkMux](https://github.com/Muxumuscode/InkMux). Try one photo on the device first to choose
-the dithering.
-
 ## Decided
 
 | Question | Decision |
@@ -230,4 +226,5 @@ the dithering.
 | Darkroom frame changes in Photo Lab | They apply (Photo Lab says how many frames keep their own settings) |
 | Single Darkroom prints | Only in the by-frame view, not in the version list |
 | Mystery film | In both modes; Darkroom preview shows the colour, not the name |
+| Sleep screens for an e-reader (InkMux) | Dropped 26 Dec 2026: not doing it |
 | Fuji film names in recipe cards | Kept for now; renamed for the Android version (cards store film codes) |
