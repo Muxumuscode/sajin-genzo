@@ -156,6 +156,11 @@ python -m venv .venv
 
 Both scripts run the tests first.
 
+## How it's tested
+
+49 automatic tests cover reading the card, finding the film, the lab, recipes, versions and the library, and a robot goes through the whole app and
+takes screenshots. The build scripts run the tests first and stop if one fails, and a finished build can test itself from start to end.
+
 ## Tests
 
 ```bash
